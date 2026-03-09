@@ -1,0 +1,5 @@
+{
+  "name": "SkillOS 95",
+  "description": "A 90s-inspired desktop interface for browsing and downloading AI agent skills.",
+  "requestFramePermissions": ["clipboard-write"]
+}
